@@ -7,6 +7,6 @@
 
 **Something you should know**
 1. If you entered a message and pressed `Arrow Up`, message will be saved. Press `Arrow Down` and your saved message will appear!
-2. You can scroll through as many last messages as you want, just increase or decrease maximum number of cached messages in `chat/client/html/js/default.js` file.
-3. If you open input box and press anywhere outside it with your mouse, input box will hide and you'll control your player again.
+2. You can scroll through as many last messages as you want, just increase or decrease maximum number of cached messages on `chat/client/html/js/default.js` file.
+3. If you open input box and press anywhere outside it with your mouse, input box will hide and you'll control your player again (you can disable it on `chat/client/html/js/default.js` file).
 4. You can close input box by pressing `ESC` key too.
