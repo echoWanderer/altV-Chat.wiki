@@ -1,4 +1,4 @@
-### Server-side functionality
+### Client-side functionality
 Function|Description
 -|:-:
 WIP|WIP
